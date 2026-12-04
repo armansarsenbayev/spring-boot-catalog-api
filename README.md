@@ -1,4 +1,4 @@
-# finalproject
+# spring-boot-catalog-api
 
 A Spring Boot REST API for a product catalog: items belong to a category and can be available
 in several countries. Layered design (controller, service, repository) with DTOs mapped by
